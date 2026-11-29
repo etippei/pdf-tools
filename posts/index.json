@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": 98,
+      "title": "5 PDF Security Mistakes You Should Avoid — Quick Guide",
+      "slug": "5-pdf-security-mistakes-you-should-avoid-quick-guide",
+      "date": "November 29, 2026",
+      "category": "Tip",
+      "excerpt": "Discover 5 common PDF security mistakes that put your sensitive documents at risk. Learn how to protect your files with passwords, encryption, and safe sharing practices.",
+      "file": "098-5-pdf-security-mistakes-you-should-avoid-quick-guide.html",
+      "url": "/posts/098-5-pdf-security-mistakes-you-should-avoid-quick-guide.html",
+      "created_at": "2026-11-29T13:56:12Z"
+    },
+    {
       "id": 97,
       "title": "5 Time-Saving PDF Shortcuts You Should Know — Quick Guide",
       "slug": "5-time-saving-pdf-shortcuts-you-should-know-quick-guide",
@@ -538,17 +549,6 @@
       "file": "049-5-best-pdf-to-powerpoint-converters-compared.html",
       "url": "/posts/049-5-best-pdf-to-powerpoint-converters-compared.html",
       "created_at": "2026-08-08T14:40:52Z"
-    },
-    {
-      "id": 48,
-      "title": "PDF to PowerPoint Conversion: The Complete Guide",
-      "slug": "pdf-to-powerpoint-conversion-the-complete-guide",
-      "date": "August 6, 2026",
-      "category": "Tutorial",
-      "excerpt": "The complete guide to converting PDF to PowerPoint. Compare online tools, desktop software, and AI-powered methods. Includes privacy tips and troubleshooting.",
-      "file": "048-pdf-to-powerpoint-conversion-the-complete-guide.html",
-      "url": "/posts/048-pdf-to-powerpoint-conversion-the-complete-guide.html",
-      "created_at": "2026-08-06T13:47:36Z"
     }
   ],
   "categories": [
