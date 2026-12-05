@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": 101,
+      "title": "5 PDF Mistakes That Cost You Money — Quick Guide",
+      "slug": "5-pdf-mistakes-that-cost-you-money-quick-guide",
+      "date": "December 5, 2026",
+      "category": "Tip",
+      "excerpt": "Discover 5 common PDF mistakes that cost you money. Learn how to avoid unnecessary printing costs, software subscriptions, and document errors.",
+      "file": "101-5-pdf-mistakes-that-cost-you-money-quick-guide.html",
+      "url": "/posts/101-5-pdf-mistakes-that-cost-you-money-quick-guide.html",
+      "created_at": "2026-12-05T14:47:05Z"
+    },
+    {
       "id": 100,
       "title": "5 Ways to Reduce PDF File Size Without Losing Quality — Quick Guide",
       "slug": "5-ways-to-reduce-pdf-file-size-without-losing-quality-quick-",
@@ -538,17 +549,6 @@
       "file": "052-how-to-convert-pdf-to-jpg-which-method-works-best-complete-g.html",
       "url": "/posts/052-how-to-convert-pdf-to-jpg-which-method-works-best-complete-g.html",
       "created_at": "2026-08-15T13:51:33Z"
-    },
-    {
-      "id": 51,
-      "title": "How to Convert PDF to JPG: The Complete Guide",
-      "slug": "how-to-convert-pdf-to-jpg-the-complete-guide",
-      "date": "August 13, 2026",
-      "category": "Tutorial",
-      "excerpt": "The complete guide to converting PDF to JPG images. Learn why convert, compare methods, get pro tips, and troubleshoot common issues.",
-      "file": "051-how-to-convert-pdf-to-jpg-the-complete-guide.html",
-      "url": "/posts/051-how-to-convert-pdf-to-jpg-the-complete-guide.html",
-      "created_at": "2026-08-13T13:15:08Z"
     }
   ],
   "categories": [
