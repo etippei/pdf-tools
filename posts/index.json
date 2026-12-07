@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": 102,
+      "title": "5 PDF Features You're Probably Not Using (But Should Be) — Quick Guide",
+      "slug": "5-pdf-features-youre-probably-not-using-but-should-be-quick-",
+      "date": "December 7, 2026",
+      "category": "Tip",
+      "excerpt": "Discover 5 underused PDF features that can save you time and improve your documents. Learn about OCR, AI summaries, document comparison, and more.",
+      "file": "102-5-pdf-features-youre-probably-not-using-but-should-be-quick-.html",
+      "url": "/posts/102-5-pdf-features-youre-probably-not-using-but-should-be-quick-.html",
+      "created_at": "2026-12-07T09:49:59Z"
+    },
+    {
       "id": 101,
       "title": "5 PDF Mistakes That Cost You Money — Quick Guide",
       "slug": "5-pdf-mistakes-that-cost-you-money-quick-guide",
@@ -538,17 +549,6 @@
       "file": "053-how-to-convert-pdf-to-jpg-which-method-works-best-complete-g.html",
       "url": "/posts/053-how-to-convert-pdf-to-jpg-which-method-works-best-complete-g.html",
       "created_at": "2026-08-17T15:46:22Z"
-    },
-    {
-      "id": 52,
-      "title": "How to Convert PDF to JPG: Which Method Works Best? — Complete Guide",
-      "slug": "how-to-convert-pdf-to-jpg-which-method-works-best-complete-g",
-      "date": "August 15, 2026",
-      "category": "Tutorial",
-      "excerpt": "Compare online tools, desktop software, and built-in methods for converting PDF to JPG. Learn which approach works best for quality, privacy, and speed.",
-      "file": "052-how-to-convert-pdf-to-jpg-which-method-works-best-complete-g.html",
-      "url": "/posts/052-how-to-convert-pdf-to-jpg-which-method-works-best-complete-g.html",
-      "created_at": "2026-08-15T13:51:33Z"
     }
   ],
   "categories": [
