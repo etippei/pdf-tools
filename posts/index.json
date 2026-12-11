@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": 103,
+      "title": "5 PDF Automation Ideas That Save Hours Every Week — Quick Guide",
+      "slug": "5-pdf-automation-ideas-that-save-hours-every-week-quick-guid",
+      "date": "December 11, 2026",
+      "category": "Tip",
+      "excerpt": "Discover 5 practical PDF automation ideas that save hours every week. Learn batch processing, OCR workflows, and AI-powered document handling.",
+      "file": "103-5-pdf-automation-ideas-that-save-hours-every-week-quick-guid.html",
+      "url": "/posts/103-5-pdf-automation-ideas-that-save-hours-every-week-quick-guid.html",
+      "created_at": "2026-12-11T10:17:26Z"
+    },
+    {
       "id": 102,
       "title": "5 PDF Features You're Probably Not Using (But Should Be) — Quick Guide",
       "slug": "5-pdf-features-youre-probably-not-using-but-should-be-quick-",
@@ -538,17 +549,6 @@
       "file": "054-how-to-convert-pdf-to-jpg-the-complete-guide.html",
       "url": "/posts/054-how-to-convert-pdf-to-jpg-the-complete-guide.html",
       "created_at": "2026-08-20T15:23:11Z"
-    },
-    {
-      "id": 53,
-      "title": "How to Convert PDF to JPG: Which Method Works Best? — Complete Guide",
-      "slug": "how-to-convert-pdf-to-jpg-which-method-works-best-complete-g",
-      "date": "August 17, 2026",
-      "category": "Tutorial",
-      "excerpt": "Compare online tools, desktop software, and built-in methods for converting PDF to JPG. Learn which approach works best for quality, privacy, and speed.",
-      "file": "053-how-to-convert-pdf-to-jpg-which-method-works-best-complete-g.html",
-      "url": "/posts/053-how-to-convert-pdf-to-jpg-which-method-works-best-complete-g.html",
-      "created_at": "2026-08-17T15:46:22Z"
     }
   ],
   "categories": [
