@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": 106,
+      "title": "5 Ways to Make Your PDFs More Secure — Quick Guide",
+      "slug": "5-ways-to-make-your-pdfs-more-secure-quick-guide",
+      "date": "December 17, 2026",
+      "category": "Tip",
+      "excerpt": "Discover 5 practical ways to make your PDFs more secure. Learn about password protection, encryption, metadata removal, and safe sharing practices.",
+      "file": "106-5-ways-to-make-your-pdfs-more-secure-quick-guide.html",
+      "url": "/posts/106-5-ways-to-make-your-pdfs-more-secure-quick-guide.html",
+      "created_at": "2026-12-17T11:52:21Z"
+    },
+    {
       "id": 105,
       "title": "5 Ways to Make Your PDFs More Accessible — Quick Guide",
       "slug": "5-ways-to-make-your-pdfs-more-accessible-quick-guide",
@@ -538,17 +549,6 @@
       "file": "057-how-to-convert-jpg-to-pdf-the-complete-guide.html",
       "url": "/posts/057-how-to-convert-jpg-to-pdf-the-complete-guide.html",
       "created_at": "2026-08-27T12:24:26Z"
-    },
-    {
-      "id": 56,
-      "title": "Image to PDF Conversion: Which Method Works Best? — Complete Guide",
-      "slug": "image-to-pdf-conversion-which-method-works-best-complete-gui",
-      "date": "August 24, 2026",
-      "category": "Tutorial",
-      "excerpt": "Compare online tools, desktop software, and built-in methods for converting images to PDF. Learn which approach works best for quality, privacy, and speed.",
-      "file": "056-image-to-pdf-conversion-which-method-works-best-complete-gui.html",
-      "url": "/posts/056-image-to-pdf-conversion-which-method-works-best-complete-gui.html",
-      "created_at": "2026-08-24T15:16:43Z"
     }
   ],
   "categories": [
