@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": 107,
+      "title": "5 Ways to Make Your PDFs Load Faster — Quick Guide",
+      "slug": "5-ways-to-make-your-pdfs-load-faster-quick-guide",
+      "date": "December 18, 2026",
+      "category": "Tip",
+      "excerpt": "Discover 5 practical ways to make your PDFs load faster. Learn how to reduce file size, optimize images, and improve document performance.",
+      "file": "107-5-ways-to-make-your-pdfs-load-faster-quick-guide.html",
+      "url": "/posts/107-5-ways-to-make-your-pdfs-load-faster-quick-guide.html",
+      "created_at": "2026-12-18T14:24:57Z"
+    },
+    {
       "id": 106,
       "title": "5 Ways to Make Your PDFs More Secure — Quick Guide",
       "slug": "5-ways-to-make-your-pdfs-more-secure-quick-guide",
@@ -538,17 +549,6 @@
       "file": "058-how-to-convert-jpg-to-pdf-which-method-works-best-complete-g.html",
       "url": "/posts/058-how-to-convert-jpg-to-pdf-which-method-works-best-complete-g.html",
       "created_at": "2026-08-29T14:32:15Z"
-    },
-    {
-      "id": 57,
-      "title": "How to Convert JPG to PDF: The Complete Guide",
-      "slug": "how-to-convert-jpg-to-pdf-the-complete-guide",
-      "date": "August 27, 2026",
-      "category": "Tutorial",
-      "excerpt": "The complete guide to converting JPG images to PDF. Learn why, how, and which method works best for quality, privacy, and speed.",
-      "file": "057-how-to-convert-jpg-to-pdf-the-complete-guide.html",
-      "url": "/posts/057-how-to-convert-jpg-to-pdf-the-complete-guide.html",
-      "created_at": "2026-08-27T12:24:26Z"
     }
   ],
   "categories": [
