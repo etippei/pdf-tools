@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": 109,
+      "title": "5 Ways to Make Your PDFs More Professional — Quick Guide",
+      "slug": "5-ways-to-make-your-pdfs-more-professional-quick-guide",
+      "date": "December 24, 2026",
+      "category": "Tip",
+      "excerpt": "Discover 5 practical ways to make your PDFs look more professional. Learn about page numbers, watermarks, compression, and document organization.",
+      "file": "109-5-ways-to-make-your-pdfs-more-professional-quick-guide.html",
+      "url": "/posts/109-5-ways-to-make-your-pdfs-more-professional-quick-guide.html",
+      "created_at": "2026-12-24T09:42:05Z"
+    },
+    {
       "id": 108,
       "title": "5 Ways to Make Your PDFs Easier to Read — Quick Guide",
       "slug": "5-ways-to-make-your-pdfs-easier-to-read-quick-guide",
@@ -538,17 +549,6 @@
       "file": "060-ocr-vs-manual-typing-which-is-better-complete-guide.html",
       "url": "/posts/060-ocr-vs-manual-typing-which-is-better-complete-guide.html",
       "created_at": "2026-09-03T12:31:13Z"
-    },
-    {
-      "id": 59,
-      "title": "How to Use OCR to Extract Text from PDF: The Complete Guide",
-      "slug": "how-to-use-ocr-to-extract-text-from-pdf-the-complete-guide",
-      "date": "August 31, 2026",
-      "category": "Tutorial",
-      "excerpt": "The complete guide to using OCR to extract text from PDFs. Learn how to convert scanned documents into editable, searchable text.",
-      "file": "059-how-to-use-ocr-to-extract-text-from-pdf-the-complete-guide.html",
-      "url": "/posts/059-how-to-use-ocr-to-extract-text-from-pdf-the-complete-guide.html",
-      "created_at": "2026-08-31T12:28:49Z"
     }
   ],
   "categories": [
