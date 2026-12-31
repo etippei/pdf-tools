@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Create a Fillable PDF Form: The Complete Guide | AIPDFLY Blog</title>
+    <meta name="description" content="The complete guide to creating fillable PDF forms. Learn how to add text fields, checkboxes, dropdowns, and signature fields to any PDF.">
+    <meta name="keywords" content="Tutorial, pdf tips, pdf tutorial">
+    <link rel="canonical" href="https://aipdfly.com/posts/">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/dark-mode.css">
+    <script src="/darkmode.js"></script>
+    
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Roboto', sans-serif; -webkit-font-smoothing: antialiased; }
+        .markdown-body { line-height: 1.8; font-size: 16px; }
+        .markdown-body h1 { font-size: 2em; margin: 1em 0 0.5em; font-weight: bold; }
+        .markdown-body h2 { font-size: 1.5em; margin: 1em 0 0.5em; font-weight: bold; }
+        .markdown-body h3 { font-size: 1.25em; margin: 0.8em 0 0.4em; font-weight: bold; }
+        .markdown-body p { margin: 1em 0; }
+        .markdown-body pre { background: #f4f4f4; padding: 1em; border-radius: 8px; overflow-x: auto; }
+        .markdown-body code { background: #f4f4f4; padding: 0.2em 0.4em; border-radius: 4px; }
+        .markdown-body img { max-width: 100%; height: auto; border-radius: 8px; }
+        .markdown-body ul, .markdown-body ol { margin: 0.5em 0 0.5em 1.5em; }
+        .markdown-body blockquote { border-left: 4px solid #8b5cf6; margin: 1em 0; padding-left: 1em; color: #666; }
+        .markdown-body a { color: #8b5cf6; text-decoration: underline; }
+        .markdown-body table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+        .markdown-body th, .markdown-body td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        .markdown-body th { background: #f3f4f6; }
+        .dark-mode .markdown-body th { background: #374151; }
+        .dark-mode .markdown-body pre { background: #1e293b; }
+        .dark-mode .markdown-body code { background: #1e293b; color: #e2e8f0; }
+        .dark-mode .markdown-body blockquote { color: #9ca3af; }
+        .dark-mode .markdown-body td { border-color: #374151; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb { background: #c7d2fe; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #8b5cf6; }
+        .dark-mode ::-webkit-scrollbar-track { background: #1f2937; }
+        #darkModeToggle { transition: all 0.2s ease; }
+        #darkModeToggle:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="container mx-auto px-4 lg:px-8 py-4 flex justify-between items-center flex-wrap gap-4">
+            <a href="/" class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">AIPDFLY</a>
+            <div class="flex items-center gap-2 bg-gray-100 rounded-full p-1">
+                <a href="/" class="tab-btn px-6 py-2.5 rounded-full text-base font-semibold transition-all text-gray-700 hover:text-purple-600 hover:bg-gray-200"><i class="fas fa-wrench mr-2"></i> Tools</a>
+                <a href="/blog.html" class="tab-btn px-6 py-2.5 rounded-full text-base font-semibold transition-all bg-purple-600 text-white shadow-sm"><i class="fas fa-newspaper mr-2"></i> Blog</a>
+                <a href="/pricing.html" class="tab-btn px-6 py-2.5 rounded-full text-base font-semibold transition-all text-gray-700 hover:text-purple-600 hover:bg-gray-200"><i class="fas fa-tag mr-2"></i> Pricing</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="/contact.html" class="text-gray-600 hover:text-purple-600 transition flex items-center gap-1"><i class="fas fa-envelope"></i> Contact</a>
+                <a href="/help.html" class="text-gray-600 hover:text-purple-600 transition flex items-center gap-1"><i class="fas fa-question-circle"></i> Help</a>
+                <button id="darkModeToggle" class="text-gray-600 hover:text-purple-600 transition text-xl w-8 h-8 flex items-center justify-center rounded-full hover:bg-gray-100"><i class="fas fa-moon"></i></button>
+                <div id="userSection"><a href="/login.html" class="bg-purple-600 text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-purple-700 transition flex items-center gap-1"><i class="fas fa-user"></i> Login</a></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-4 lg:px-8 py-8 max-w-4xl">
+        <article class="bg-white rounded-2xl shadow-lg p-6 md:p-10">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">How to Create a Fillable PDF Form: The Complete Guide</h1>
+            <div class="flex items-center gap-4 text-gray-500 mb-8 pb-4 border-b">
+                <span><i class="far fa-calendar-alt mr-2"></i>December 31, 2026</span>
+                <span><i class="fas fa-tag mr-2"></i>Tutorial</span>
+            </div>
+            <div class="markdown-body prose max-w-none">
+                <h1>How to Create a Fillable PDF Form: The Complete Guide</h1>
+<p>Paper forms are outdated. They need to be printed, filled out by hand, scanned, and emailed back. Digital fillable forms are faster, easier, and more professional.</p>
+<p>This complete guide covers everything: why create fillable forms, types of form fields, step-by-step methods, design tips, troubleshooting, and privacy considerations.</p>
+<hr>
+<h2>Why Create Fillable PDF Forms?</h2>
+<p>Creating fillable forms is one of the most valuable document tasks. Here&#39;s why people do it:</p>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Why Create Fillable Forms</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Save time</strong></td>
+<td>No printing, scanning, or mailing</td>
+</tr>
+<tr>
+<td><strong>Reduce errors</strong></td>
+<td>Clear fields and validation</td>
+</tr>
+<tr>
+<td><strong>Professional appearance</strong></td>
+<td>Branded, polished documents</td>
+</tr>
+<tr>
+<td><strong>Easy collection</strong></td>
+<td>Email or share forms instantly</td>
+</tr>
+<tr>
+<td><strong>Complete on any device</strong></td>
+<td>Works on computers, tablets, and phones</td>
+</tr>
+<tr>
+<td><strong>No coding required</strong></td>
+<td>Simple point-and-click creation</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Types of Form Fields</h2>
+<p>Not all form fields are the same. Here are the main types:</p>
+<table>
+<thead>
+<tr>
+<th>Field Type</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Text Field</strong></td>
+<td>Single line of text</td>
+<td>Name, Email, Phone</td>
+</tr>
+<tr>
+<td><strong>Text Area</strong></td>
+<td>Multiple lines of text</td>
+<td>Comments, Address</td>
+</tr>
+<tr>
+<td><strong>Checkbox</strong></td>
+<td>Select multiple options</td>
+<td>Interests, Preferences</td>
+</tr>
+<tr>
+<td><strong>Radio Button</strong></td>
+<td>Select one option</td>
+<td>Gender, Yes/No</td>
+</tr>
+<tr>
+<td><strong>Dropdown List</strong></td>
+<td>Select from a list</td>
+<td>Country, State</td>
+</tr>
+<tr>
+<td><strong>Date Picker</strong></td>
+<td>Select a date</td>
+<td>Birthdate, Appointment</td>
+</tr>
+<tr>
+<td><strong>Signature Field</strong></td>
+<td>Draw a signature</td>
+<td>Sign here</td>
+</tr>
+<tr>
+<td><strong>File Upload</strong></td>
+<td>Attach a file</td>
+<td>Upload photo</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Method 1: Online PDF Form Creator (Recommended)</h2>
+<p>Online tools like AIPDFLY require no installation and work on any device with a browser. The best ones process files locally, keeping your data private.</p>
+<p><strong>How it works:</strong></p>
+<ol>
+<li>Visit <a href="https://aipdfly.com/create-form.html">AIPDFLY Create Form Tool</a></li>
+<li>Choose how to start:<ul>
+<li><strong>Start from Scratch</strong> – Create a form from a blank page</li>
+<li><strong>Upload PDF Template</strong> – Add fields to an existing document</li>
+<li><strong>Use a Template</strong> – Start with a pre-made form</li>
+</ul>
+</li>
+<li>Add form fields:<ul>
+<li>Click &quot;Add Text Field&quot;</li>
+<li>Position it on the page</li>
+<li>Set field name (e.g., &quot;full_name&quot;)</li>
+<li>Choose text size and style</li>
+</ul>
+</li>
+<li>Configure field properties:<ul>
+<li><strong>Required</strong> – Makes the field mandatory</li>
+<li><strong>Default Value</strong> – Pre-fills the field</li>
+<li><strong>Max Characters</strong> – Limits text entry length</li>
+<li><strong>Format</strong> – Text / Number / Date / Email</li>
+</ul>
+</li>
+<li>Arrange fields:<ul>
+<li>Drag and drop to position</li>
+<li>Align for organization</li>
+<li>Resize as needed</li>
+</ul>
+</li>
+<li>Click &quot;Create Form&quot;</li>
+<li>Download your fillable PDF</li>
+</ol>
+<p><strong>Key features:</strong></p>
+<ul>
+<li>Supports files up to 10MB (free) or 20MB (Pro)</li>
+<li>Multiple field types</li>
+<li>Field properties customization</li>
+<li>100% private — local processing, no server uploads</li>
+</ul>
+<p><strong>When to use:</strong> Most form creation needs, quick results, all devices.</p>
+<p><strong>Try:</strong> <a href="https://aipdfly.com/create-form.html">AIPDFLY Create Form Tool</a></p>
+<hr>
+<h2>Method 2: Adobe Acrobat Pro (Desktop)</h2>
+<p>Adobe Acrobat Pro offers the highest quality form creation with full control over settings.</p>
+<p><strong>How it works:</strong></p>
+<ol>
+<li>Open the PDF in Acrobat Pro</li>
+<li>Click <strong>Tools &gt; Prepare Form</strong></li>
+<li>Acrobat detects existing form fields (if any)</li>
+<li>Add new fields:<ul>
+<li>Click <strong>Add Text Field</strong></li>
+<li>Position on the page</li>
+<li>Set field name and properties</li>
+</ul>
+</li>
+<li>Configure field properties:<ul>
+<li><strong>Name</strong> – Unique identifier</li>
+<li><strong>Tooltip</strong> – Help text</li>
+<li><strong>Required</strong> – Mandatory field</li>
+<li><strong>Format</strong> – Text, Number, Date, etc.</li>
+</ul>
+</li>
+<li>Click <strong>Save</strong> and test the form</li>
+</ol>
+<p><strong>Pros:</strong></p>
+<ul>
+<li>Highest quality output</li>
+<li>Full control over properties</li>
+<li>Advanced features (calculations, validation)</li>
+<li>Works offline</li>
+<li>Batch processing</li>
+</ul>
+<p><strong>Cons:</strong></p>
+<ul>
+<li>Expensive (subscription required)</li>
+<li>Installation required</li>
+</ul>
+<p><strong>When to use:</strong> Professional use, complex forms, sensitive documents.</p>
+<hr>
+<h2>Method 3: LibreOffice (Free Desktop)</h2>
+<p>LibreOffice offers a free, open-source way to create fillable PDF forms.</p>
+<p><strong>How it works:</strong></p>
+<ol>
+<li>Open LibreOffice Writer</li>
+<li>Design your form layout</li>
+<li>Go to <strong>View &gt; Toolbars &gt; Form Controls</strong></li>
+<li>Add form fields:<ul>
+<li>Text Box</li>
+<li>Check Box</li>
+<li>Option Button</li>
+<li>List Box</li>
+</ul>
+</li>
+<li>Set field properties</li>
+<li>Go to <strong>File &gt; Export as PDF</strong></li>
+<li>Check <strong>Create PDF form</strong></li>
+<li>Save the PDF</li>
+</ol>
+<p><strong>Pros:</strong></p>
+<ul>
+<li>Completely free</li>
+<li>Works offline</li>
+<li>Full control over design</li>
+</ul>
+<p><strong>Cons:</strong></p>
+<ul>
+<li>Limited advanced features</li>
+<li>Learning curve for form controls</li>
+<li>Formatting may be basic</li>
+</ul>
+<p><strong>When to use:</strong> Free offline form creation, simple forms.</p>
+<hr>
+<h2>Method 4: Google Forms (Free Cloud-Based)</h2>
+<p>Google Forms offers a free way to create forms, though not as PDFs.</p>
+<p><strong>How it works:</strong></p>
+<ol>
+<li>Go to Google Forms</li>
+<li>Create your form</li>
+<li>Share the link with users</li>
+<li>Collect responses in Google Sheets</li>
+</ol>
+<p><strong>Pros:</strong></p>
+<ul>
+<li>Completely free</li>
+<li>Works on any device</li>
+<li>Automatic data collection</li>
+<li>Built-in analytics</li>
+</ul>
+<p><strong>Cons:</strong></p>
+<ul>
+<li>Not a PDF form</li>
+<li>Requires internet</li>
+<li>Limited design control</li>
+</ul>
+<p><strong>When to use:</strong> When you need data collection, not a downloadable PDF.</p>
+<hr>
+<h2>Method 5: Microsoft Word (Windows)</h2>
+<p>Windows users can use Microsoft Word to create fillable forms.</p>
+<p><strong>How it works:</strong></p>
+<ol>
+<li>Open Word</li>
+<li>Go to <strong>File &gt; Options &gt; Customize Ribbon</strong></li>
+<li>Enable <strong>Developer</strong> tab</li>
+<li>Add form controls:<ul>
+<li><strong>Rich Text Content Control</strong></li>
+<li><strong>Plain Text Content Control</strong></li>
+<li><strong>Check Box Content Control</strong></li>
+<li><strong>Dropdown List Content Control</strong></li>
+</ul>
+</li>
+<li>Design your form</li>
+<li>Save as PDF</li>
+<li>Enable form fields in PDF export</li>
+</ol>
+<p><strong>Pros:</strong></p>
+<ul>
+<li>Free with Word</li>
+<li>Works offline</li>
+<li>Full control over design</li>
+</ul>
+<p><strong>Cons:</strong></p>
+<ul>
+<li>Limited PDF form features</li>
+<li>Requires Developer tab</li>
+<li>Not ideal for complex forms</li>
+</ul>
+<p><strong>When to use:</strong> Windows users, simple forms.</p>
+<hr>
+<h2>Method Comparison Table</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Privacy</th>
+<th>Quality</th>
+<th>Speed</th>
+<th>Cost</th>
+<th>Best Use Case</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>AIPDFLY</strong></td>
+<td>High (local)</td>
+<td>High</td>
+<td>Fast</td>
+<td>Free/Paid</td>
+<td>Most form creation</td>
+</tr>
+<tr>
+<td><strong>Adobe Acrobat</strong></td>
+<td>High (local)</td>
+<td>Excellent</td>
+<td>Fast</td>
+<td>Expensive</td>
+<td>Professional, complex forms</td>
+</tr>
+<tr>
+<td><strong>LibreOffice</strong></td>
+<td>High (local)</td>
+<td>Good</td>
+<td>Moderate</td>
+<td>Free</td>
+<td>Offline, simple forms</td>
+</tr>
+<tr>
+<td><strong>Google Forms</strong></td>
+<td>Cloud</td>
+<td>N/A</td>
+<td>Fast</td>
+<td>Free</td>
+<td>Data collection (not PDF)</td>
+</tr>
+<tr>
+<td><strong>Microsoft Word</strong></td>
+<td>High (local)</td>
+<td>Good</td>
+<td>Moderate</td>
+<td>Free (with Office)</td>
+<td>Windows users, simple forms</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Form Design Tips</h2>
+<table>
+<thead>
+<tr>
+<th>Tip</th>
+<th>Why It Matters</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Use clear labels</strong></td>
+<td>Users know exactly what to enter</td>
+</tr>
+<tr>
+<td><strong>Group related fields</strong></td>
+<td>Section breaks make forms easier to fill</td>
+</tr>
+<tr>
+<td><strong>Keep it simple</strong></td>
+<td>Only ask for what you need</td>
+</tr>
+<tr>
+<td><strong>Test the form</strong></td>
+<td>Fill it out yourself before sending</td>
+</tr>
+<tr>
+<td><strong>Add instructions</strong></td>
+<td>Help users understand what to do</td>
+</tr>
+<tr>
+<td><strong>Make it accessible</strong></td>
+<td>Use proper labels for screen readers</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Common Form Types</h2>
+<p><strong>Application Forms</strong></p>
+<blockquote>
+<p>Job applications, membership applications, school admissions.</p>
+</blockquote>
+<p><strong>Registration Forms</strong></p>
+<blockquote>
+<p>Event registration, class registration, account sign-up.</p>
+</blockquote>
+<p><strong>Feedback Forms</strong></p>
+<blockquote>
+<p>Customer satisfaction surveys, product reviews, suggestion forms.</p>
+</blockquote>
+<p><strong>Order Forms</strong></p>
+<blockquote>
+<p>Product orders, service requests, purchase orders.</p>
+</blockquote>
+<p><strong>Legal Forms</strong></p>
+<blockquote>
+<p>Consent forms, release forms, agreement forms.</p>
+</blockquote>
+<hr>
+<h2>Pro Tips for Best Results</h2>
+<table>
+<thead>
+<tr>
+<th>Tip</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Use auto-tab</strong></td>
+<td>Fields automatically advance when filling</td>
+</tr>
+<tr>
+<td><strong>Set tab order</strong></td>
+<td>Logical progression from top to bottom</td>
+</tr>
+<tr>
+<td><strong>Make important fields required</strong></td>
+<td>Don&#39;t let users skip critical info</td>
+</tr>
+<tr>
+<td><strong>Use validation</strong></td>
+<td>Prevent invalid entries (e.g., email format)</td>
+</tr>
+<tr>
+<td><strong>Test on different devices</strong></td>
+<td>Ensure it works on mobile too</td>
+</tr>
+<tr>
+<td><strong>Add a &quot;Submit&quot; button</strong></td>
+<td>Makes it clear the form is complete</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Common Issues and Solutions</h2>
+<table>
+<thead>
+<tr>
+<th>Issue</th>
+<th>Solution</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Fields not editable</strong></td>
+<td>Check if the PDF is locked</td>
+</tr>
+<tr>
+<td><strong>Tab order wrong</strong></td>
+<td>Set tab order in field properties</td>
+</tr>
+<tr>
+<td><strong>Fields too small</strong></td>
+<td>Resize fields for easier input</td>
+</tr>
+<tr>
+<td><strong>Form doesn&#39;t save data</strong></td>
+<td>Use a PDF reader that supports forms</td>
+</tr>
+<tr>
+<td><strong>Scanned PDF won&#39;t work</strong></td>
+<td>Use OCR first to make it editable</td>
+</tr>
+<tr>
+<td><strong>Password-protected PDF</strong></td>
+<td>Remove password first (if you have permission)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Frequently Asked Questions</h2>
+<h3>Is creating fillable forms really free?</h3>
+<p>Yes! AIPDFLY free users get 5 form creations per day. Pro users get unlimited processing.</p>
+<h3>What PDF readers support fillable forms?</h3>
+<p>Adobe Acrobat Reader, Preview (macOS), and most modern browsers support fillable forms.</p>
+<h3>Do you store my PDF files?</h3>
+<p>AIPDFLY processes everything locally in your browser. Your files never leave your device.</p>
+<h3>Can users submit form data?</h3>
+<p>Forms can be emailed, printed, or shared. Data is not automatically submitted to a server.</p>
+<h3>Can I edit a form after creating it?</h3>
+<p>Yes. Upload the PDF again to add, modify, or remove fields.</p>
+<h3>Are fillable forms secure?</h3>
+<p>You can password-protect your form to control access. Data is not sent to any server.</p>
+<h3>Can I create a fillable form from a scanned PDF?</h3>
+<p>Yes. Use <a href="https://aipdfly.com/ocr.html">AIPDFLY OCR Tool</a> first to make the scan editable, then add form fields.</p>
+<hr>
+<h2>Try It Now</h2>
+<p>Ready to create your own fillable PDF form? Visit <a href="https://aipdfly.com/create-form.html">AIPDFLY Create Form Tool</a> and build professional forms in seconds — no registration required.</p>
+<hr>
+<p><strong>Related Tools:</strong> <a href="https://aipdfly.com/create-form.html">Create Form Tool</a> | <a href="https://aipdfly.com/ocr.html">OCR Tool</a> | <a href="https://aipdfly.com/protect-pdf.html">Protect PDF</a> | <a href="https://aipdfly.com/compress-pdf.html">Compress PDF</a> | <a href="https://aipdfly.com/merge-pdf.html">Merge PDF</a></p>
+
+            </div>
+            <div class="mt-8 pt-6 border-t text-center">
+                <a href="/blog.html" class="inline-flex items-center gap-2 text-purple-600 hover:text-purple-700">
+                    <i class="fas fa-arrow-left"></i> Back to Blog
+                </a>
+            </div>
+        </article>
+    </div>
+
+    <footer class="bg-gray-800 text-gray-300 py-10 mt-12">
+        <div class="container mx-auto px-4 lg:px-8 text-center text-sm">
+            <p>&copy; 2026 AIPDFLY. All rights reserved.</p>
+            <p class="mt-2">
+                <a href="/privacy-policy.html" class="hover:text-white mx-2 transition">Privacy Policy</a> |
+                <a href="/terms-of-service.html" class="hover:text-white mx-2 transition">Terms of Service</a> |
+                <a href="/cookie-policy.html" class="hover:text-white mx-2 transition">Cookie Policy</a>
+            </p>
+        </div>
+    </footer>
+    <script>
+        // 用户菜单
+        const userEmail = localStorage.getItem('userEmail');
+        const authToken = localStorage.getItem('authToken');
+        const isPro = localStorage.getItem('isPro') === 'true';
+        const userSection = document.getElementById('userSection');
+        function initUserMenu() {
+            if (!userSection) return;
+            if (userEmail && authToken) {
+                userSection.innerHTML = `<div class="relative" id="userMenuContainer"><button id="userMenuBtn" class="bg-purple-600 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-purple-700 transition flex items-center gap-1"><i class="fas fa-user-circle"></i><span>${userEmail.split('@')[0]}</span><i class="fas fa-chevron-down text-xs ml-1"></i></button><div id="userDropdown" class="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg z-20 hidden">${isPro ? '<p class="px-4 py-2 text-green-600 text-sm border-b"><i class="fas fa-crown mr-1"></i> Pro Member</p>' : ''}<a href="/account.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">My Account</a><a href="#" id="logoutBtn" class="block px-4 py-2 text-red-600 hover:bg-gray-100">Logout</a></div></div>`;
+                setTimeout(() => {
+                    const container = document.getElementById('userMenuContainer');
+                    const btn = document.getElementById('userMenuBtn');
+                    const dropdown = document.getElementById('userDropdown');
+                    if (btn && dropdown) {
+                        btn.addEventListener('click', (e) => { e.stopPropagation(); dropdown.classList.toggle('hidden'); });
+                        document.addEventListener('click', (e) => { if (container && !container.contains(e.target)) dropdown.classList.add('hidden'); });
+                    }
+                    const logout = document.getElementById('logoutBtn');
+                    if (logout) logout.addEventListener('click', (e) => { e.preventDefault(); localStorage.removeItem('userEmail'); localStorage.removeItem('authToken'); localStorage.removeItem('isPro'); window.location.reload(); });
+                }, 100);
+            } else {
+                userSection.innerHTML = `<a href="/login.html" class="bg-purple-600 text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-purple-700 transition flex items-center gap-1"><i class="fas fa-user"></i> Login</a>`;
+            }
+        }
+        initUserMenu();
+        // 暗黑模式
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            document.documentElement.classList.add('dark-mode');
+            darkModeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        }
+        darkModeToggle.addEventListener('click', () => {
+            const isDark = document.documentElement.classList.toggle('dark-mode');
+            localStorage.setItem('darkMode', isDark ? 'enabled' : 'disabled');
+            darkModeToggle.innerHTML = isDark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+        });
+        // 高亮当前标签
+        const currentPage = window.location.pathname.split('/').pop() || 'blog.html';
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            const href = btn.getAttribute('href').replace('/', '');
+            if (href === currentPage || (currentPage.startsWith('posts/') && href === 'blog.html')) {
+                btn.classList.add('bg-purple-600', 'text-white', 'shadow-sm');
+                btn.classList.remove('text-gray-700');
+            } else {
+                btn.classList.remove('bg-purple-600', 'text-white', 'shadow-sm');
+                btn.classList.add('text-gray-700');
+            }
+        });
+    </script>
+</body>
+</html>

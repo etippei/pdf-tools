@@ -1,6 +1,17 @@
 {
   "posts": [
     {
+      "id": 112,
+      "title": "How to Create a Fillable PDF Form: The Complete Guide",
+      "slug": "how-to-create-a-fillable-pdf-form-the-complete-guide",
+      "date": "December 31, 2026",
+      "category": "Tutorial",
+      "excerpt": "The complete guide to creating fillable PDF forms. Learn how to add text fields, checkboxes, dropdowns, and signature fields to any PDF.",
+      "file": "112-how-to-create-a-fillable-pdf-form-the-complete-guide.html",
+      "url": "/posts/112-how-to-create-a-fillable-pdf-form-the-complete-guide.html",
+      "created_at": "2026-12-31T10:00:09Z"
+    },
+    {
       "id": 111,
       "title": "How to Print PDF Without Margins: The Complete Guide",
       "slug": "how-to-print-pdf-without-margins-the-complete-guide",
@@ -538,17 +549,6 @@
       "file": "063-how-to-chat-with-pdf-using-ai-the-complete-guide.html",
       "url": "/posts/063-how-to-chat-with-pdf-using-ai-the-complete-guide.html",
       "created_at": "2026-09-10T12:19:32Z"
-    },
-    {
-      "id": 62,
-      "title": "AI Summary vs AI Chat with PDF: Which One Do You Need? — Complete Guide",
-      "slug": "ai-summary-vs-ai-chat-with-pdf-which-one-do-you-need-complet",
-      "date": "September 7, 2026",
-      "category": "Tutorial",
-      "excerpt": "Compare AI summary tools and AI chat with PDF. Learn which approach works best for your document needs — overview or deep questioning.",
-      "file": "062-ai-summary-vs-ai-chat-with-pdf-which-one-do-you-need-complet.html",
-      "url": "/posts/062-ai-summary-vs-ai-chat-with-pdf-which-one-do-you-need-complet.html",
-      "created_at": "2026-09-07T15:11:36Z"
     }
   ],
   "categories": [
